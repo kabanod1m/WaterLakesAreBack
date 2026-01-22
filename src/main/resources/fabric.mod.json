@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "waterlakesareback",
+  "version": "${version}",
+  "name": "WaterLakesAreBack",
+  "description": "Brings back water lakes after their 1.18 removal",
+  "authors": [
+    "kabanod1m"
+  ],
+  "contact": {
+    "website": "winglessbirds.org",
+    "repo": "https://github.com/kabanod1m/WaterLakesAreBack"
+  },
+  "license": "MIT",
+  "icon": "assets/waterlakesareback/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "org.winglessbirds.waterlakesareback.WaterLakesAreBack"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
