@@ -1,3 +1,4 @@
+<img src="https://raw.githubusercontent.com/kabanod1m/WaterLakesAreBack/refs/heads/master/src/main/resources/assets/waterlakesareback/icon.png"/>
 # WaterLakesAreBack
 A small Fabric Minecraft mod that returns water lakes after their removal in Minecraft 1.18.\
 They were removed because cave aquifers were doing good enough of a job at replacing them, but what if you have noise caves disabled by another mod?
@@ -10,7 +11,7 @@ They were removed because cave aquifers were doing good enough of a job at repla
 I made this mod because I really liked the Moderner Beta mod with its early release world generation, but it doesn't bring back water lakes, so I had to do it to complete the scenery. 
 
 ### Installation
-Requires Minecraft 1.20.1, [Fabric Loader](https://fabricmc.net/) >=0.14.25 and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).\
+Requires Minecraft 1.20.1, [Fabric Loader](https://fabricmc.net/) >=0.14.25 and [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
 
 ### Configuration
 The mod cannot be configured, but technically you can modify properties like chance of occurrence (the less, the more common) if you unpack .json files from the data folder, modify them yourself and pack them back in. 
