@@ -1,4 +1,5 @@
 <img src="https://raw.githubusercontent.com/kabanod1m/WaterLakesAreBack/refs/heads/master/src/main/resources/assets/waterlakesareback/icon.png"/>
+
 # WaterLakesAreBack
 A small Fabric Minecraft mod that returns water lakes after their removal in Minecraft 1.18.\
 They were removed because cave aquifers were doing good enough of a job at replacing them, but what if you have noise caves disabled by another mod?
